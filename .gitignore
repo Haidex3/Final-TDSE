@@ -1,0 +1,12 @@
+app/__pycache__/__init__.cpython-314.pyc
+app/__pycache__/auditoria.cpython-314.pyc
+app/__pycache__/config.cpython-314.pyc
+app/__pycache__/errores.cpython-314.pyc
+app/__pycache__/main.cpython-314.pyc
+app/__pycache__/medidor.cpython-314.pyc
+app/__pycache__/registro.cpython-314.pyc
+app/__pycache__/schemas.cpython-314.pyc
+tests/__pycache__/conftest.cpython-314-pytest-9.2.0.pyc
+tests/__pycache__/test_conflicto.cpython-314-pytest-9.2.0.pyc
+tests/__pycache__/test_invalido.cpython-314-pytest-9.2.0.pyc
+tests/__pycache__/test_valido.cpython-314-pytest-9.2.0.pyc
