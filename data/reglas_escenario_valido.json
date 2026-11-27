@@ -1,0 +1,12 @@
+{
+  "reglas": [
+    {"id": "POL-01", "familia": "CAFE2", "version": 1, "publicada": "2026-03-01",
+     "estado": "reemplazada", "reemplazada_por": "POL-02",
+     "aprobada_por": ["comercial", "operaciones"], "requiere_cliente_activo": false,
+     "descripcion": "2 bebidas calientes; 20% en la segunda bebida"},
+    {"id": "POL-02", "familia": "CAFE2", "version": 2, "publicada": "2026-03-15",
+     "estado": "vigente", "reemplazada_por": null,
+     "aprobada_por": ["comercial", "operaciones"], "requiere_cliente_activo": true,
+     "descripcion": "Solo clientes activos; incluye té"}
+  ]
+}

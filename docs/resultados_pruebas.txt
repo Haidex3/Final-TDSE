@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.9, pytest-9.2.0, pluggy-1.7.0 -- /home/Haider/Documents/GitHub/Final-TDSE/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/Haider/Documents/GitHub/Final-TDSE
+plugins: anyio-4.16.0
+collecting ... collected 10 items
+
+tests/test_conflicto.py::test_conflicto_exige_decision_humana PASSED     [ 10%]
+tests/test_conflicto.py::test_bitacora_no_guarda_cliente_activo PASSED   [ 20%]
+tests/test_invalido.py::test_falta_promocion_mostrada PASSED             [ 30%]
+tests/test_invalido.py::test_promocion_inexistente PASSED                [ 40%]
+tests/test_invalido.py::test_campo_extra_rechazado PASSED                [ 50%]
+tests/test_invalido.py::test_sin_api_key PASSED                          [ 60%]
+tests/test_invalido.py::test_health PASSED                               [ 70%]
+tests/test_valido.py::test_pol02_es_consistente PASSED                   [ 80%]
+tests/test_valido.py::test_pol01_es_discrepancia PASSED                  [ 90%]
+tests/test_valido.py::test_sin_cliente_activo_no_falla PASSED            [100%]
+
+============================== 10 passed in 0.09s ==============================
